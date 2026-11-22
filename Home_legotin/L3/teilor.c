@@ -13,6 +13,7 @@ double arg, num, res, tl_res;
 short nu, h, anw, b;
 char choise, cg;
 
+
 // structure of functions that we choose
 typedef struct{
     char* namef;
