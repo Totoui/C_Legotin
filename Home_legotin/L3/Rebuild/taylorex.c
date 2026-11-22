@@ -88,7 +88,9 @@ int main(void)
         if (*choise == 'n' || *choise == 'N')
         {
             free(choise);
-            void *choise = NULL;
+            free(cg);
+
+            void *choise = NULL, *cg = NULL;
             return 0;
         }
     }
